@@ -1,0 +1,15 @@
+Experiment No. 21
+
+Aim:
+Experiment with auto, static, register, and extern variables.
+
+Concept Used:
+Storage classes define the scope, lifetime and default value of a variable. An auto variable is the default for local variables; it is created when the block is entered and destroyed on exit. A static local variable keeps its value between function calls and is initialised only once. A register variable is a request to the compiler to keep the variable in a CPU register for fast access (its address cannot be taken). An extern variable is declared in one place and defined elsewhere, which allows a global variable to be shared across functions and files.
+
+Output:
+Call 1 -> auto a = 1, static s = 1
+Call 2 -> auto a = 1, static s = 2
+Call 3 -> auto a = 1, static s = 3
+extern globalVar = 150
+extern globalVar = 200
+Sum of 1 to 5 using register variable = 15

@@ -1,0 +1,27 @@
+Experiment No. 26
+
+Aim:
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concept Used:
+A structure is a user-defined data type that groups variables of different data types under a single name. The struct keyword defines the template and its members are accessed with the dot (.) operator. To store the records of many students, an array of structures is created, where each element holds the roll number, name and marks of one student. Loops are used to read and display the records.
+
+Output:
+Enter details of student 1
+  Roll number: 2610991030
+  Name       : Swati Wadhwa
+  Marks      : 88.5
+Enter details of student 2
+  Roll number: 2610991031
+  Name       : Riya Sharma
+  Marks      : 92
+Enter details of student 3
+  Roll number: 2610991032
+  Name       : Aman Verma
+  Marks      : 79.5
+
+Roll No      Name                 Marks
+-----------------------------------------------
+2610991030   Swati Wadhwa         88.50
+2610991031   Riya Sharma          92.00
+2610991032   Aman Verma           79.50

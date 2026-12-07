@@ -1,0 +1,23 @@
+Experiment No. 30
+
+Aim:
+Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+Concept Used:
+A string in C is a character array terminated by the null character '\0'. The header file string.h provides many string handling functions: strlen() returns the length of a string, strcpy() copies one string into another, strcat() appends one string to another, strcmp() compares two strings and returns 0 if they are equal, and strrev() reverses a string. Since strrev() is not part of standard C and is not available in GCC, the string is reversed using a small user-defined function. A do-while loop with a switch statement is used to display the menu repeatedly until the user chooses to exit.
+
+Output:
+Enter first string : hii
+Enter second string: dear
+
+1. strlen  2. strcpy  3. strcat  4. strcmp  5. reverse  6. Exit
+Enter your choice: 2
+After strcpy, copied string = hii
+
+1. strlen  2. strcpy  3. strcat  4. strcmp  5. reverse  6. Exit
+Enter your choice: 1
+Length of 'hii' = 3
+
+1. strlen  2. strcpy  3. strcat  4. strcmp  5. reverse  6. Exit
+Enter your choice: 6
+Exiting the program

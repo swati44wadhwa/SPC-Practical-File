@@ -1,0 +1,14 @@
+Experiment No. 19
+
+Aim:
+Write program to Display Prime Numbers Between Intervals Using Function.
+
+Concept Used:
+A prime number is a natural number greater than 1 that has no divisors other than 1 and itself. A user-defined function isPrime() receives a number as argument and returns 1 if it is prime and 0 otherwise. It is enough to check divisibility from 2 up to the square root of the number. The main() function reads the lower and upper limits of the interval and calls isPrime() for every number in that range.
+
+Output:
+Enter lower and upper limits: 10
+60
+Prime numbers between 10 and 60 are:
+11 13 17 19 23 29 31 37 41 43 47 53 59
+Total prime numbers = 13

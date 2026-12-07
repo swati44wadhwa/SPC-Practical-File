@@ -1,0 +1,15 @@
+Experiment No. 17
+
+Aim:
+Write the program to print the following pattern: 1 2 3 4 5 6 / 2 4 6 8 10 12 / 3 6 9 12 15 18 / 4 8 12 16 20 24 / 5 10 15 20 25 30 / 6 12 18 24 30 36
+
+Concept Used:
+The pattern is a 6 x 6 multiplication table in which the element in row i and column j is i x j. It is generated with two nested for loops: the outer loop runs over the rows (i = 1 to 6) and the inner loop runs over the columns (j = 1 to 6). The width specifier %-4d in printf() keeps all the columns neatly aligned.
+
+Output:
+1   2   3   4   5   6   
+2   4   6   8   10  12  
+3   6   9   12  15  18  
+4   8   12  16  20  24  
+5   10  15  20  25  30  
+6   12  18  24  30  36  

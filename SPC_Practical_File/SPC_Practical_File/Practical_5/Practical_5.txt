@@ -1,0 +1,20 @@
+Experiment No. 5
+
+Aim:
+Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+Concept Used:
+A variable is a named memory location whose value can change during execution, while a constant (declared with const or #define) cannot be modified. The basic data types are int, float, double and char. Variable names must begin with a letter or underscore, can contain letters, digits and underscores, cannot be a keyword and are case sensitive. Scope decides where a variable can be accessed: a global variable is declared outside all functions and is visible everywhere, while a local variable is visible only inside the block in which it is declared.
+
+Output:
+College       : Chitkara University
+age           : 18
+Age           : 20
+cgpa          : 10.0
+grade         : A
+pi            : 3.1415926536
+_total_marks  : 500
+GST (const)   : 18.5
+Global count  : 10
+Inner block age (local scope): 50
+Outer block age               : 18

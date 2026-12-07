@@ -1,0 +1,12 @@
+Experiment No. 10
+
+Aim:
+Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+Concept Used:
+The if-else-if ladder checks a series of conditions from top to bottom and executes the block of the first condition that is true. It is used here to convert marks into a grade. The switch statement selects one of many blocks of code based on the value of an expression; each case ends with break so that execution does not fall through to the next case. The grade character obtained from the ladder is passed to switch to print the remark.
+
+Output:
+Enter marks (0-100): 99
+Marks = 99, Grade = A
+Remark: Outstanding

@@ -1,0 +1,26 @@
+Experiment No. 6
+
+Aim:
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+Concept Used:
+Data types define the kind of value a variable can store and the memory required for it. Type modifiers (short, long, signed and unsigned) change the size or range of the basic data types. The sizeof() operator returns the number of bytes occupied by a data type or variable. Arithmetic operators (+, -, *, /, %) are then applied to the variables, and integer division discards the fractional part.
+
+Output:
+Size of char          : 1 byte
+Size of short int     : 2 bytes
+Size of int           : 4 bytes
+Size of unsigned int  : 4 bytes
+Size of long int      : 4 bytes
+Size of long long int : 8 bytes
+Size of float         : 4 bytes
+Size of double        : 8 bytes
+Size of long double   : 12 bytes
+
+Arithmetic operations on a = 17 and b = 5
+a + b = 22
+a - b = 12
+a * b = 85
+a / b = 3
+a % b = 2
+a / b (float division) = 3.40

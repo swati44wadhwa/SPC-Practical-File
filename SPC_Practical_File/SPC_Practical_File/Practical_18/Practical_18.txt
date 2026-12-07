@@ -1,0 +1,19 @@
+Experiment No. 18
+
+Aim:
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+Concept Used:
+The break statement terminates the nearest enclosing loop immediately, continue skips the remaining statements of the current iteration and moves to the next one, and goto transfers control unconditionally to a labelled statement. The first 10 Fibonacci numbers are generated with a for loop, and the sum of even numbers is found by testing i % 2 == 0 for every number from 1 to N. In part (c) continue is used to skip multiples of 3, break to stop the loop at 10, and goto to jump to a label placed after the loop.
+
+Output:
+First 10 Fibonacci numbers: 0 1 1 2 3 5 8 13 21 34
+Enter N: 6
+Sum of even numbers till 6 = 12
+Numbers from 1 to 15 (skip multiples of 3, stop after 10): 1 2 4 5 7 8 10
+goto iteration 1
+goto iteration 2
+goto iteration 3
+goto iteration 4
+goto iteration 5
+Loop finished using goto

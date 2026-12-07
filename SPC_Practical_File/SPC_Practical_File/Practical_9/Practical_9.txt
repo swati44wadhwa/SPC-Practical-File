@@ -1,0 +1,21 @@
+Experiment No. 9
+
+Aim:
+Write a program to evaluate each of the following equations: (i) V = u + at (ii) S = ut + 1/2at^2 (iii) T = 2*a + sqrt(b) + 9c (iv) H = sqrt(b^2 + p^2)
+
+Concept Used:
+Mathematical formulae are converted into C expressions using operators and the functions of the math.h header file. sqrt() calculates the square root and pow() calculates a power. Care should be taken with operator precedence and integer division: 1/2 evaluates to 0 in C, so the constant is written as 0.5 (or 1.0/2) to get the correct result. While compiling with GCC on Linux the math library is linked with the -lm option.
+
+Output:
+Enter u, a and t: 13
+67
+89
+(i)   V = u + at          = 5976.00
+(ii)  S = ut + 1/2 at^2   = 266510.50
+Enter a, b and c: 7
+9
+3
+(iii) T = 2a + sqrt(b)+9c = 44.00
+Enter b and p: 7
+6
+(iv)  H = sqrt(b^2 + p^2) = 9.22

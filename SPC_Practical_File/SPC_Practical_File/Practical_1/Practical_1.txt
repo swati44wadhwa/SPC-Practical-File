@@ -1,0 +1,12 @@
+Experiment No. 1
+
+Aim:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program.
+
+Concept Used:
+A C compiler translates the human-readable C source code into machine code that the computer can execute. GCC (GNU Compiler Collection) is installed on Windows through MinGW, while on Linux it is available through the package manager. Code::Blocks is an IDE that bundles an editor, a compiler and a debugger in one window. A C program passes through four stages: preprocessing (header files and macros are expanded), compilation (source code is converted to assembly), assembling (assembly is converted to object code) and linking (object code is combined with library code to form the executable). Every C program starts execution from the main() function, and #include <stdio.h> provides the printf() function used for output.
+
+Output:
+PS C:\Users\PC\OneDrive\Desktop\cfile> gcc ex1.c -o e
+PS C:\Users\PC\OneDrive\Desktop\cfile> ./e
+Hello, World!

@@ -1,0 +1,13 @@
+Experiment No. 15
+
+Aim:
+Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant. (ii) To check whether a number is positive, negative or zero.
+
+Concept Used:
+The switch statement compares the value of an expression with several case labels and executes the matching block. Multiple case labels can share the same block, which is used here to group the five vowels (a, e, i, o, u in both lower and upper case), while the default label handles consonants. Since switch works only on integral values and not on ranges, the sign of the number is first converted to 1, -1 or 0 with the help of the ternary operator and the result is used as the switch expression.
+
+Output:
+Enter an alphabet: a
+a is a vowel
+Enter a number: 7
+7 is positive

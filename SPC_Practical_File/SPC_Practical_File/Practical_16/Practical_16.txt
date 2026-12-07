@@ -1,0 +1,26 @@
+Experiment No. 16
+
+Aim:
+Write a program to print the following patterns: (a) a left-aligned triangle of dots, (b) a right-aligned triangle of dots.
+
+Concept Used:
+Patterns are printed using nested loops. The outer loop controls the number of rows and the inner loop controls what is printed in each row. For the left-aligned triangle, row i prints i dots. For the right-aligned triangle, each row first prints (n - i) spaces with one inner loop and then i dots with another inner loop. A newline is printed at the end of every row.
+
+Output:
+Pattern (a)
+. 
+. . 
+. . . 
+. . . . 
+. . . . . 
+. . . . . . 
+. . . . . . . 
+
+Pattern (b)
+            . 
+          . . 
+        . . . 
+      . . . . 
+    . . . . . 
+  . . . . . . 
+. . . . . . . 

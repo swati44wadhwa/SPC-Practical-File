@@ -1,0 +1,12 @@
+Experiment No. 13
+
+Aim:
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concept Used:
+The last digit of a number is obtained using the modulus operator (num % 10) and the last digit is removed using integer division (num / 10). Repeating this inside a loop until the number becomes zero lets us count the digits. The reverse is built by multiplying the reversed number so far by 10 and adding the extracted digit, i.e. rev = rev * 10 + digit.
+
+Output:
+Enter a number: 78
+Number of digits in 78 = 2
+Reverse of 78 = 87

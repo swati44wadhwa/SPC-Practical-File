@@ -1,0 +1,15 @@
+Experiment No. 3
+
+Aim:
+Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+Concept Used:
+Preprocessor directives are instructions that begin with the # symbol and are processed before the actual compilation starts. #include is used to add header files, and #define is used to create symbolic constants and macros. A macro with arguments works like a function but the text is simply substituted by the preprocessor at the place of use. Comments are removed by the preprocessor, so a statement written inside a comment is never executed and has no effect on the output.
+
+Output:
+Value of PI        : 3.14159
+Maximum marks      : 100
+Side of square     : 7
+Square of side     : 49
+Area of circle     : 78.54
+Commented statements are ignored by the compiler

@@ -1,0 +1,21 @@
+Experiment No. 25
+
+Aim:
+Use array concept to find transpose of a Matrix.
+
+Concept Used:
+The transpose of a matrix is obtained by interchanging its rows and columns. If A is a matrix of order m x n, its transpose is a matrix of order n x m in which t[j][i] = a[i][j]. Nested loops are used to read the matrix, copy each element to the swapped position of the new matrix and display both matrices.
+
+Output:
+Enter rows and columns of the matrix: 2
+2
+Enter the elements:
+2 3 4 5
+
+Original matrix:
+   2   3
+   4   5
+
+Transpose of the matrix:
+   2   4
+   3   5

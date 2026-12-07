@@ -1,0 +1,12 @@
+Experiment No. 27
+
+Aim:
+Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used:
+A structure Distance with two members, feet and inches, is used to represent a distance. The feet and inches of the two distances are added separately. Since 1 foot = 12 inches, if the sum of the inches becomes 12 or more, the extra inches are converted into feet by dividing by 12 and the remainder (sum % 12) is kept as inches.
+
+Output:
+Enter first distance (feet inch): 5 8
+Enter second distance (feet inch): 3 9
+Sum of distances = 9 feet 5 inches

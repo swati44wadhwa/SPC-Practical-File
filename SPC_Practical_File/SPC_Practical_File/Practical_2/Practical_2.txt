@@ -1,0 +1,11 @@
+Experiment No. 2
+
+Aim:
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+Concept Used:
+The basic structure of a C program consists of header file inclusion, the main() function, a block of statements enclosed in curly braces, and a return statement. Every statement ends with a semicolon. Comments are ignored by the compiler and are used to document the code: single line comments start with // and multi-line comments are enclosed between /* and */. The printf() function prints formatted output on the screen and the escape sequence \n moves the cursor to the next line.
+
+Output:
+Hello, C!
+Welcome to Structured Programming Concepts

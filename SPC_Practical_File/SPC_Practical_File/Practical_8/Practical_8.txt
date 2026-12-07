@@ -1,0 +1,18 @@
+Experiment No. 8
+
+Aim:
+Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Concept Used:
+The ternary (conditional) operator has the form condition ? expression1 : expression2 and is a short form of if-else. Nesting two ternary operators lets us find the largest of three numbers. Type casting converts a value from one data type to another. Implicit casting is done automatically by the compiler, whereas explicit casting is written by the programmer as (type) value, for example (float) a or (int) f. Converting a char to int gives its ASCII code and an int to char gives the corresponding character.
+
+Output:
+Maximum of 4201211, 6422356 and 4201120 is 6422356
+
+--- Type casting ---
+Float 7.89 to int  : 7
+Int 65 to float    : 65.00
+Int 65 to char     : A
+Char 'k' to int    : 107
+7 / 2 without cast : 3
+(float)7 / 2 (cast) : 3.50

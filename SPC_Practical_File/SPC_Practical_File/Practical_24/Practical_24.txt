@@ -1,0 +1,14 @@
+Experiment No. 24
+
+Aim:
+Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+
+Concept Used:
+Two matrices A (of order m x n) and B (of order n x p) can be multiplied only if the number of columns of A equals the number of rows of B. The resultant matrix C has the order m x p and each element is calculated as c[i][j] = sum of a[i][k] x b[k][j] for k = 0 to n-1. This needs three nested loops: the first two select the position (i, j) of the result and the third loop performs the multiply-and-add.
+
+Output:
+Enter rows and columns of first matrix: 3
+4
+Enter rows and columns of second matrix: 2
+4
+Multiplication is not possible

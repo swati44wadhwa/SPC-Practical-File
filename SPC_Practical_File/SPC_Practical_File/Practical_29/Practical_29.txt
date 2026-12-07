@@ -1,0 +1,26 @@
+Experiment No. 29
+
+Aim:
+Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Concept Used:
+An array of structures stores many records of the same structure type, here one element for each of the five employees. An array can also be a member of a structure; here every employee has an array salary[3] that stores the monthly salary of three months. Members of the inner array are accessed as emp[i].salary[j]. The total salary of each employee is calculated by running a loop over this inner array.
+
+Output:
+Employee 1 - ID, Name: 101 Rahul
+  Salary of 3 months: 30000 31000 30500
+Employee 2 - ID, Name: 102 Neha
+  Salary of 3 months: 28000 28000 29000
+Employee 3 - ID, Name: 103 Karan
+  Salary of 3 months: 35000 36000 35500
+Employee 4 - ID, Name: 104 Pooja
+  Salary of 3 months: 40000 41000 42000
+Employee 5 - ID, Name: 105 Amit
+  Salary of 3 months: 25000 25500 26000
+
+ID    Name       Month1    Month2    Month3    Total
+101   Rahul      30000     31000     30500     91500
+102   Neha       28000     28000     29000     85000
+103   Karan      35000     36000     35500     106500
+104   Pooja      40000     41000     42000     123000
+105   Amit       25000     25500     26000     76500

@@ -1,0 +1,21 @@
+Experiment No. 4
+
+Aim:
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used:
+The scanf() function reads formatted input from the keyboard and stores it in variables using their addresses (the & operator). The format specifiers %d, %f and %c are used for int, float and char respectively. A string with spaces is read using the scanset %[^\n], which reads characters until a newline is found. The printf() function with width and precision specifiers such as %-15s and %.2f prints the output in a neat tabular form.
+
+Output:
+Enter your name: Swati
+Enter your age: 18
+Enter marks in three subjects: 99 100 100
+
+------ Student Details ------
+Name       : Swati
+Age        : 18 years
+Subject 1  : 99.00
+Subject 2  : 100.00
+Subject 3  : 100.00
+Total      : 299.00 / 300
+Percentage : 99.67%

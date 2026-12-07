@@ -1,0 +1,12 @@
+Experiment No. 23
+
+Aim:
+Practice while an array of integers is given, find all duplicates in the array.
+
+Concept Used:
+To find duplicates, each element of the array is compared with all the elements that come after it using two nested loops. If two elements are equal, the value is a duplicate. An additional array (or a visited flag) is used so that a duplicate value is printed only once even if it occurs more than twice.
+
+Output:
+Enter the size of the array: 4
+Enter 4 elements: 8 6 5 4
+Duplicate elements: No duplicates found

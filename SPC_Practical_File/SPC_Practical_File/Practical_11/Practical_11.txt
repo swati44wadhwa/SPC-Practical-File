@@ -1,0 +1,11 @@
+Experiment No. 11
+
+Aim:
+Create a program using while loop to print the sum of first n natural numbers.
+
+Concept Used:
+A while loop is an entry-controlled loop: the condition is evaluated before every iteration and the body is executed as long as the condition is true. A counter variable is initialised before the loop, tested in the condition and updated inside the body. The sum of the first n natural numbers is found by adding the counter to a running total on each pass of the loop.
+
+Output:
+Enter the value of n: 6
+Sum of first 6 natural numbers = 21

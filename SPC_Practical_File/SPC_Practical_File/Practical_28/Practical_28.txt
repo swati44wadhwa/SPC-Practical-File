@@ -1,0 +1,12 @@
+Experiment No. 28
+
+Aim:
+Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used:
+A complex number has the form a + bi where a is the real part and b is the imaginary part. A structure Complex with two float members, real and imag, is used to store a complex number. To add two complex numbers, their real parts are added together and their imaginary parts are added together: (a + bi) + (c + di) = (a + c) + (b + d)i. A function that accepts and returns structures is used to perform the addition.
+
+Output:
+Enter real and imaginary part of first number : 4.5 3
+Enter real and imaginary part of second number: 2.5 4
+(4.5 + 3.0i) + (2.5 + 4.0i) = 7.0 + 7.0i

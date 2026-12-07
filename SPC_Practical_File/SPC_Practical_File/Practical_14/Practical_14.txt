@@ -1,0 +1,11 @@
+Experiment No. 14
+
+Aim:
+Implement a program to generate the Fibonacci series.
+
+Concept Used:
+The Fibonacci series is a sequence in which each term is the sum of the two preceding terms, starting from 0 and 1: 0, 1, 1, 2, 3, 5, 8, ... Two variables hold the previous two terms, a third variable stores their sum, and the variables are shifted forward in every iteration of the loop.
+
+Output:
+Enter the number of terms: 6
+Fibonacci series: 0 1 1 2 3 5
